@@ -4,6 +4,9 @@ dist
 dist-ssr
 *.local
 
+# Screenshots (dev artifacts)
+screenshot_*.png
+
 # Editor
 .vscode/*
 !.vscode/extensions.json
