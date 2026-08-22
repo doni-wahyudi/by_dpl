@@ -1,0 +1,202 @@
+export const translations = {
+  // ─── Announcement Bar ───
+  'announcement.freeShipping':    { id: 'Gratis Ongkir Se-Indonesia — Pesan Hari Ini!',                       en: 'Free Shipping Nationwide — Order Today!' },
+  'announcement.limited':         { id: 'Koleksi Eid Terbatas — Selama Stok Tersedia',                        en: 'Limited Eid Collection — While Stocks Last' },
+  'announcement.cod':             { id: 'COD Tersedia — Bayar Saat Barang Diterima',                           en: 'COD Available — Pay When You Receive' },
+
+  // ─── Navbar ───
+  'nav.home':          { id: 'Beranda',       en: 'Home' },
+  'nav.collections':   { id: 'Koleksi',       en: 'Collections' },
+  'nav.features':      { id: 'Fitur',         en: 'Features' },
+  'nav.testimonials':  { id: 'Testimoni',     en: 'Testimonials' },
+  'nav.cta':           { id: 'Konsultasi Ukuran (WhatsApp)', en: 'Size Consultation (WhatsApp)' },
+  'nav.tagline':       { id: "Muslimah Syar'i Slimwear",     en: "Muslimah Syar'i Slimwear" },
+
+  // ─── Hero ───
+  'hero.badge1':       { id: 'Efek Melangsingkan',          en: 'Elongating Effect' },
+  'hero.badge2':       { id: 'Siap Umroh',                   en: 'Umroh Ready' },
+  'hero.badge3':       { id: 'Busui & Wudhu Friendly',       en: 'Busui & Wudhu Friendly' },
+  'hero.title1':       { id: 'Tampil Jenjang & Elegan',      en: 'Look Elongated & Elegant' },
+  'hero.title2':       { id: "dalam Kesempurnaan Syar'i",    en: "in Complete Syar'i Grace" },
+  'hero.subtitle':     { id: "Busana syar'i inovatif dan fungsional dengan potongan peninggi postur, kain anti-UV yang adem, serta detail ramah menyusui dan wudhu.", en: "Innovative, functional syar'i wear designed with height-enhancing cuts, breathable anti-UV fabrics, and nursing/wudhu-friendly details." },
+  'hero.ctaPrimary':   { id: 'Konsultasi via WhatsApp',      en: 'Consult via WhatsApp' },
+  'hero.ctaSecondary': { id: 'Jelajahi Koleksi',              en: 'Explore Collection' },
+  'hero.stat1Value':   { id: '5.000+',                       en: '5,000+' },
+  'hero.stat1Label':   { id: 'Muslimah Bahagia',              en: 'Happy Muslimah' },
+  'hero.stat2Value':   { id: '4,9/5',                        en: '4.9/5' },
+  'hero.stat2Label':   { id: 'Rating Pelanggan',              en: 'Customer Rating' },
+  'hero.stat3Value':   { id: '10rb+',                        en: '10K+' },
+  'hero.stat3Label':   { id: 'Pesanan Terkirim',              en: 'Orders Shipped' },
+
+  // ─── Trust Badges ───
+  'trust.title1': { id: '100% Original',    en: '100% Original' },
+  'trust.sub1':   { id: 'Kualitas Asli by.dpl', en: 'Authentic by.dpl Quality' },
+  'trust.title2': { id: 'Gratis Ongkir',     en: 'Free Shipping' },
+  'trust.sub2':   { id: 'Pengiriman Se-Indonesia', en: 'Nationwide Delivery' },
+  'trust.title3': { id: 'Mudah Tukar',       en: 'Easy Returns' },
+  'trust.sub3':   { id: 'Kebijakan Tukar 7 Hari', en: '7-Day Exchange Policy' },
+  'trust.title4': { id: 'COD Tersedia',      en: 'COD Available' },
+  'trust.sub4':   { id: 'Bayar di Tempat',    en: 'Pay on Delivery' },
+
+  // ─── Problem / Solution ───
+  'ps.heading':   { id: 'The by.dpl Difference',  en: 'The by.dpl Difference' },
+  'ps.title':     { id: 'Lelah Kompromi? Kami Juga.', en: 'Tired of Compromising? So Were We.' },
+  'ps.subtitle':  { id: 'Setiap potongan dirancang untuk menyelesaikan frustrasi nyata Muslimah dengan busana modest.', en: 'We designed every piece to solve the real frustrations Muslimah face with modest fashion.' },
+  'ps.p1': { id: 'Gamis bikin kelihatan gembul dan tanpa bentuk', en: 'Gamis makes you look bulky and shapeless' },
+  'ps.s1': { id: 'Potongan vertikal melangsingkan — tanpa memperlihatkan lekuk tubuh', en: 'Elongating vertical cuts create a slimmer silhouette — without showing body contours' },
+  'ps.p2': { id: 'Baju kusut parah saat perjalanan umroh', en: 'Outfits wrinkle badly during Umroh travel' },
+  'ps.s2': { id: 'Kain premium tanpa setrika — buka koper langsung siap sholat', en: 'Premium ironless fabric — unpack and pray, looking perfectly presentable' },
+  'ps.p3': { id: 'Susah menyusui dengan baju tertutup', en: 'Hard to breastfeed in layered modest wear' },
+  'ps.s3': { id: 'Resleting Busui tersembunyi untuk akses menyusui yang mudah dan tertutup', en: 'Hidden Busui zippers for discreet, easy nursing access' },
+  'ps.p4': { id: 'Lengan baju ribet saat wudhu', en: 'Sleeves are a hassle during wudhu' },
+  'ps.s4': { id: 'Manset mudah digulung yang tetap di tempat — nggak ada lagi lengan basah', en: 'Easy-roll cuffs that stay put — no more wet sleeves' },
+  'ps.p5': { id: 'Susah cari khimar cocok untuk outfit umroh', en: 'Matching khimar is hard to find for Umroh outfits' },
+  'ps.s5': { id: 'Setiap set Umroh Series sudah termasuk French Khimar — langsung siap sholat', en: 'Every Umroh Series set includes a matching French Khimar — prayer-ready instantly' },
+  'ps.p6': { id: 'Gamis pesta kelihatan kuno dan gembul', en: 'Formal gamis look dated and frumpy' },
+  'ps.s6': { id: 'Gaun renda high-waist dengan siluet modern — elegan yang melangsingkan', en: 'High-waist lace gowns with modern silhouettes — elegance that elongates' },
+
+  // ─── Before / After ───
+  'ba.heading':  { id: 'Lihat Perbedaannya', en: 'See the Difference' },
+  'ba.title':    { id: 'Efek Melangsingkan, Divisualisasikan', en: 'The Elongating Effect, Visualized' },
+  'ba.subtitle': { id: 'Orang sama, tinggi sama — potongan pola berbeda. Teknik jahit vertikal kami menciptakan ilusi optik tinggi tanpa memperlihatkan lekuk tubuh.', en: 'Same person, same height — different pattern cuts. Our proprietary vertical-seam technique creates an optical illusion of height without showing body contours.' },
+  'ba.beforeTag':  { id: 'Sebelum — Gamis Biasa',     en: 'Before — Regular Gamis' },
+  'ba.b1':         { id: 'Bentuk kotak, tanpa struktur', en: 'Box-shaped, no structure' },
+  'ba.b2':         { id: 'Garis jahitan horizontal',     en: 'Horizontal seam lines' },
+  'ba.b3':         { id: 'Terlihat lebih lebar & pendek', en: 'Looks wider & shorter' },
+  'ba.beforeQuote':{ id: '"Aku selalu merasa gamis-ku bikin kelihatan lebih lebar."', en: '"I always felt my gamis made me look wider than I actually am."' },
+  'ba.afterTag':   { id: 'Sesudah — by.dpl Slimwear',  en: 'After — by.dpl Slimwear' },
+  'ba.a1':         { id: 'Potongan pola jahit vertikal',  en: 'Vertical-seam pattern cutting' },
+  'ba.a2':         { id: 'Siluet peninggi postur',        en: 'Height-enhancing silhouette' },
+  'ba.a3':         { id: 'Terlihat lebih tinggi & elegan', en: 'Looks taller & more elegant' },
+  'ba.afterQuote': { id: '"Suamiku bilang aku kelihatan lebih tinggi saat umroh!" — Fatimah A.', en: '"My husband said I looked taller on our umroh trip!" — Fatimah A.' },
+
+  // ─── Products ───
+  'prod.heading':  { id: 'Koleksi Kami', en: 'Our Collections' },
+  'prod.title':    { id: 'Tiga Seri, Satu Kamu yang Elegan', en: 'Three Series, One Elegant You' },
+  'prod.subtitle': { id: 'Dari harian hingga umroh dan acara formal — setiap potongan dirancang dengan potongan melangsingkan dan detail fungsional khas kami.', en: 'From daily wear to Umroh journeys and formal occasions — each piece is engineered with our signature elongating cut and functional details.' },
+  'prod.inquire':  { id: 'Tanya Stok via WhatsApp', en: 'Inquire Stock on WhatsApp' },
+  'prod.photo':    { id: 'foto produk', en: 'product photo' },
+
+  'prod.umroh.tag':      { id: 'UMROH SERIES', en: 'UMROH SERIES' },
+  'prod.umroh.title':    { id: 'Set French Khimar & Gamis', en: 'French Khimar & Gamis Set' },
+  'prod.umroh.desc':     { id: 'Anti-UV, tanpa setrika, siap sholat. Dirancang untuk perjalanan suci — ringan, adem, dan selalu rapi dari thawaf sampai sa\'i.', en: "Anti-UV, Ironless, Ready-to-Pray. Designed for the sacred journey — lightweight, breathable, and always presentable from thawaf to sa'i." },
+  'prod.umroh.f1':       { id: 'Kain Anti-UV',         en: 'Anti-UV Fabric' },
+  'prod.umroh.f2':       { id: 'Bahan Tanpa Setrika',  en: 'Ironless Material' },
+  'prod.umroh.f3':       { id: 'Termasuk French Khimar', en: 'French Khimar Included' },
+
+  'prod.daily.tag':      { id: 'SERI HARIAN / OOTD',  en: 'DAILY / OOTD SERIES' },
+  'prod.daily.title':    { id: 'Gamis Mix & Match',    en: 'Mix & Match Gamis' },
+  'prod.daily.desc':     { id: 'Busui/Wudhu friendly dengan sabuk pinggang fungsional untuk siluet peninggi postur. Serbaguna untuk kampus, kantor, atau jalan santai.', en: 'Busui/Wudhu friendly with a functional waist belt for a height-illusion silhouette. Versatile enough for campus, office, or casual outings.' },
+  'prod.daily.f1':       { id: 'Akses Resleting Busui',        en: 'Busui Zipper Access' },
+  'prod.daily.f2':       { id: 'Manset Ramah Wudhu',           en: 'Wudhu-Friendly Cuffs' },
+  'prod.daily.f3':       { id: 'Sabuk Pinggang Peninggi Postur', en: 'Waist Belt for Height Illusion' },
+
+  'prod.formal.tag':     { id: 'SERI KONDANGAN (FORMAL)', en: 'KONDANGAN (FORMAL) SERIES' },
+  'prod.formal.title':   { id: 'Gaun Renda Maxi',     en: 'Lace Maxi Gown' },
+  'prod.formal.desc':    { id: 'Renda Mewah & Satin dengan potongan high-waist untuk elegansi maksimal. Tampil rapi dan jenjang di setiap acara formal.', en: 'Luxe Lace & Satin with a high-waist cut for maximum elegance. Arrive looking polished and elongated at every formal occasion.' },
+  'prod.formal.f1':      { id: 'Lapisan Renda Premium',       en: 'Premium Lace Overlay' },
+  'prod.formal.f2':      { id: 'Lapisan Dalam Satin',         en: 'Satin Underlay' },
+  'prod.formal.f3':      { id: 'Potongan High-Waist Melangsingkan', en: 'High-Waist Elongating Cut' },
+
+  // ─── Material Showcase ───
+  'mat.heading':  { id: 'Teknologi Kain', en: 'Fabric Technology' },
+  'mat.title':    { id: 'Bahan Premium, Dirancang untuk Kamu', en: 'Premium Materials, Engineered for You' },
+  'mat.subtitle': { id: 'Kami tidak sekadar memilih kain — kami merekayasanya. Setiap helai benang dipilih untuk kenyamanan, ketahanan, dan performa.', en: "We don't just pick fabrics — we engineer them. Every thread is chosen for comfort, durability, and performance." },
+  'mat.name1': { id: 'Perlindungan Anti-UV', en: 'Anti-UV Protection' },
+  'mat.desc1': { id: 'Kain ber-UPF menghalangi sinar UV berbahaya — terlindungi tanpa perlu lapisan tambahan.', en: 'UPF-rated fabric blocks harmful UV rays — stay protected under the tropical sun without extra layers.' },
+  'mat.name2': { id: 'Finishing Tanpa Setrika', en: 'Ironless Finish' },
+  'mat.desc2': { id: 'Teknologi tekstil crinkle premium — keluar dari koper langsung siap dipakai.', en: "Premium crinkle-textile technology — pull it from your suitcase and it's ready to wear instantly." },
+  'mat.name3': { id: 'Tenun Bernapas', en: 'Breathable Weave' },
+  'mat.desc3': { id: 'Struktur serat ventilasi mikro menjaga tubuh tetap adem di cuaca 35°C+.', en: 'Micro-ventilation fiber structure keeps you cool in 35°C+ weather, even during outdoor events.' },
+  'mat.name4': { id: 'Cepat Kering & Anti Noda', en: 'Quick-Dry & Stain Resistant' },
+  'mat.desc4': { id: 'Lapisan nano anti tumpahan menolak noda ringan dan cepat kering — sempurna seharian.', en: 'Spill-proof nano-coating repels light stains and dries fast — perfect for all-day wear.' },
+
+  // ─── Features ───
+  'feat.heading':  { id: 'Kenapa by.dpl?', en: 'Why by.dpl?' },
+  'feat.title':    { id: 'Fungsi Bertemu Elegansi', en: 'Function Meets Elegance' },
+  'feat.subtitle': { id: 'Setiap detail disengaja — dari potongan kain hingga penempatan setiap resleting.', en: 'Every detail is intentional — from the cut of the fabric to the placement of every zipper.' },
+  'feat.t1': { id: 'Potongan Melangsingkan', en: 'Elongating Cut' },
+  'feat.s1': { id: 'Ilusi Tinggi',            en: 'Height Illusion' },
+  'feat.d1': { id: "Potongan pola proprietary kami menciptakan garis vertikal yang memanjangkan tubuh secara visual — silhouette lebih tinggi dan ramping, tetap sepenuhnya Syar'i.", en: "Our proprietary pattern cutting creates vertical lines that visually elongate the body — giving you a taller, slimmer silhouette while staying fully Syar'i-compliant." },
+  'feat.t2': { id: 'Kain Premium',            en: 'Premium Fabric' },
+  'feat.s2': { id: 'Anti-UV & Tanpa Setrika', en: 'Anti-UV & Ironless' },
+  'feat.d2': { id: 'Kain adem, siap travel dengan perlindungan UV built-in. Keluarkan dari koper langsung siap pakai — tanpa perlu disetrika.', en: "Breathable, travel-ready fabrics with built-in UV protection. Pull them out of your suitcase and they're ready to wear — no iron needed." },
+  'feat.t3': { id: 'Busui & Wudhu Friendly',  en: 'Busui & Wudhu Friendly' },
+  'feat.s3': { id: 'Dirancang untuk Kehidupan Nyata', en: 'Designed for Real Life' },
+  'feat.d3': { id: 'Resleting menyusui tersembunyi untuk ibu dan manset mudah digulung untuk wudhu — karena modesti tak boleh mengorbankan kepraktisan.', en: "Hidden nursing zippers for breastfeeding mothers and easy-roll sleeve cuffs for wudhu — because modesty should never compromise practicality." },
+  'feat.t4': { id: 'Siap Sholat',             en: 'Prayer Ready' },
+  'feat.s4': { id: 'Set French Khimar',       en: 'French Khimar Set' },
+  'feat.d4': { id: 'Setiap seri Umroh sudah termasuk French Khimar yang matching, jadi kamu selalu siap sholat — tanpa aksesoris tambahan.', en: "Every Umroh series piece comes with a matching French Khimar, so you're always ready for prayer — no extra accessories needed." },
+
+  // ─── Testimonials ───
+  'test.heading':  { id: 'Testimoni', en: 'Testimonials' },
+  'test.title':    { id: 'Dicintai Muslimah Se-Indonesia', en: 'Loved by Muslimah Across Indonesia' },
+  'test.subtitle': { id: 'Cerita nyata dari wanita nyata yang memilih elegansi tanpa kompromi.', en: 'Real stories from real women who chose elegance without compromise.' },
+  'test.t1':       { id: '"Aku selalu kesulitan dengan gamis yang bikin kelihatan lebih lebar. Potongan melangsingkan by.dpl benar-benar mengubah itu — suamiku bilang aku kelihatan lebih tinggi saat umroh! French Khimar-nya tetap sempurna di tempat saat thawaf."', en: '"I\'ve always struggled with gamis that make me look wider than I am. The by.dpl elongating cut genuinely changed that — my husband said I looked taller on our umroh trip! The French Khimar stayed perfectly in place during thawaf."' },
+  'test.h1':       { id: 'Pas & praktis untuk umroh', en: 'Proper fit & Umroh convenience' },
+  'test.t2':       { id: '"Sebagai ibu baru, resleting Busui-nya penyelamat — aku bisa menyusui dengan tertutup tanpa mengorbankan tampilan Syar\'i. Kainnya nggak kusut meski seharian. Sudah pesan set ketiga!"', en: '"As a new mom, the Busui zipper is a lifesaver — I can nurse discreetly without compromising my Syar\'i look. The fabric doesn\'t wrinkle even after a full day of activities. Already ordering my third set!"' },
+  'test.h2':       { id: 'Busui friendly & kain tanpa setrika', en: 'Busui friendly & ironless fabric' },
+  'test.t3':       { id: '"Aku pakai seri Kondangan ke nikahan sepupu dan banyak banget yang muji. Potongan high-waist-nya bikin aku kelihatan jauh lebih tinggi dan elegan. Kualitas rendanya premium — sepadan setiap rupiah."', en: '"I wore the Kondangan series to my cousin\'s wedding and received so many compliments. The high-waist cut made me look so much taller and elegant. The lace quality is premium — definitely worth every rupiah."' },
+  'test.h3':       { id: 'Elegansi peninggi postur', en: 'Height-enhancing elegance' },
+
+  // ─── Brand Story ───
+  'story.heading':   { id: 'Cerita Kami', en: 'Our Story' },
+  'story.title':     { id: 'Lahir dari Perjuangan Nyata', en: 'Born from a Real Struggle' },
+  'story.p1before':  { id: '"Aku ingat berdiri di depan cermin sebelum umroh pertamaku, menarik-narik gamis yang bikin aku kelihatan kayak karung. Aku ingin modesti — tapi aku juga ingin merasa', en: '"I remember standing in front of the mirror before my first umrah, tugging at a gamis that made me look like a sack. I wanted modesty — but I also wanted to feel' },
+  'story.p1italic':  { id: 'elegan', en: 'elegant' },
+  'story.p1after':   { id: '."', en: '."' },
+  'story.p2':        { id: 'Frustrasi itu menjadi obsesi. Aku menghabiskan dua tahun mempelajari teknik potong pola, menguji puluhan siluet pada wanita nyata dengan berbagai bentuk tubuh, dan mencari kain yang bisa bertahan di penerbangan 12 jam tanpa kusut.', en: "That frustration became an obsession. I spent two years studying pattern cutting, testing dozens of silhouettes on real women of all body types, and sourcing fabrics that could survive a 12-hour flight without a single wrinkle." },
+  'story.p3':        { id: 'Hasilnya? Teknik jahitan vertikal proprietary yang menciptakan ilusi melangsingkan — jadi kamu terlihat lebih tinggi dan ramping tanpa mengorbankan satu pun prinsip modesti syar\'i.', en: "The result? A proprietary vertical-seam technique that creates an elongating illusion — so you look taller and slimmer without compromising a single principle of syar'i modesty." },
+  'story.promise':   { id: 'Setiap produk by.dpl membawa janji asli itu:', en: 'Every by.dpl piece carries that original promise:' },
+  'story.promiseTxt':{ id: 'modesti yang tak perlu kamu kompromikan.', en: 'modesty you never have to compromise on.' },
+  'story.founder':   { id: 'Dpl, Pendiri',    en: 'Dpl, Founder' },
+  'story.location':  { id: 'Jakarta, Indonesia', en: 'Jakarta, Indonesia' },
+  'story.portrait':  { id: 'foto pendiri',    en: 'founder portrait' },
+
+  // ─── Size Guide ───
+  'size.heading':   { id: 'Jaminan Pas Sempurna', en: 'Perfect Fit Guarantee' },
+  'size.title':     { id: 'Bingung Ukuran?',      en: 'Not Sure About Your Size?' },
+  'size.subtitle':  { id: 'Nggak perlu tebak-tebakan. Spesialis ukuran kami akan bantu menemukan ukuran yang pas — dipersonalisasi untuk tubuh kamu, via WhatsApp.', en: 'Skip the guesswork. Our sizing specialist will help you find the perfect fit — personalized for your body, via WhatsApp.' },
+  'size.step1t':    { id: 'Kirim Ukuran Tubuh',    en: 'Send Your Measurements' },
+  'size.step1d':    { id: 'Beritahu kami tinggi, berat, lingkar dada, pinggang, dan panggul via WhatsApp.', en: 'Tell us your height, weight, bust, waist, and hip circumference via WhatsApp.' },
+  'size.step2t':    { id: 'Dapat Saran Personal',  en: 'Get Personalized Advice' },
+  'size.step2d':    { id: 'Spesialis ukuran kami akan merekomendasikan ukuran dan potongan yang sempurna untuk bentuk tubuh kamu.', en: 'Our sizing specialist will recommend the perfect size and cut for your body type.' },
+  'size.step3t':    { id: 'Terima yang Pas Sempurna', en: 'Receive the Perfect Fit' },
+  'size.step3d':    { id: 'Kami kirim pesanan kamu — dengan jaminan tukar 7 hari kalau ada yang nggak pas.', en: "We ship your order — with a 7-day exchange guarantee if anything doesn't feel right." },
+  'size.cta':       { id: 'Dapat Rekomendasi Ukuran', en: 'Get My Size Recommendation' },
+  'size.note':      { id: 'Konsultasi gratis · Biasanya dibalas dalam 5 menit', en: 'Free consultation · Usually replies within 5 minutes' },
+
+  // ─── FAQ ───
+  'faq.heading':  { id: 'FAQ', en: 'FAQ' },
+  'faq.title':    { id: 'Pertanyaan yang Sering Ditanyakan', en: 'Frequently Asked Questions' },
+  'faq.subtitle': { id: 'Semua yang perlu kamu tahu sebelum pesan.', en: 'Everything you need to know before ordering.' },
+  'faq.q1': { id: 'Bagaimana cara memilih ukuran yang tepat?', en: 'How do I choose the right size?' },
+  'faq.a1': { id: 'Kirim tinggi, berat, dan ukuran tubuh kamu via WhatsApp. Spesialis ukuran kami akan merekomendasikan ukuran dan potongan terbaik. Kami menawarkan jaminan tukar 7 hari kalau nggak pas.', en: "Send us your height, weight, and body measurements via WhatsApp. Our sizing specialist will personally recommend the best size and cut for your body type. We offer a 7-day exchange guarantee if the fit isn't perfect." },
+  'faq.q2': { id: 'Apakah efek melangsingkannya nyata atau cuma marketing?', en: 'Is the elongating effect real or just marketing?' },
+  'faq.a2': { id: 'Potongan pola jahitan vertikal kami menciptakan ilusi optik nyata yang membuat kamu terlihat lebih tinggi dan ramping — tanpa memperlihatkan lekuk tubuh. Teknik ini didukung prinsip desain fashion dan divalidasi ratusan testimoni pelanggan.', en: 'Our vertical-seam pattern cutting creates genuine optical illusion lines that make you appear taller and slimmer — without showing body contours. This technique is backed by fashion design principles and validated by hundreds of customer testimonials.' },
+  'faq.q3': { id: 'Kain apa yang dipakai? Cocok untuk cuaca panas?', en: 'What fabric do you use? Is it suitable for hot weather?' },
+  'faq.a3': { id: 'Kami pakai kain premium ber-UPF dengan tenun ventilasi mikro. Adem, tanpa setrika, cepat kering, dan anti noda — direkayasa khusus untuk iklim tropis Indonesia (35°C+).', en: "We use premium-grade, UPF-rated anti-UV fabric with micro-ventilation weave. It's breathable, ironless, quick-dry, and stain-resistant — specifically engineered for Indonesia's tropical climate (35°C+)." },
+  'faq.q4': { id: 'Bagaimana cara kerja fitur Busui (menyusui)?', en: 'How does the Busui (breastfeeding) feature work?' },
+  'faq.a4': { id: 'Gamis kami punya resleting samping tersembunyi yang memungkinkan akses menyusui tanpa membuka atau mengangkat baju. Resletingnya tersembunyi dalam desain jadi nggak terlihat saat tidak dipakai.', en: "Our gamis feature hidden side-seam zippers that allow discreet breastfeeding access without removing or lifting the garment. The zipper is concealed within the design so it's invisible when not in use." },
+  'faq.q5': { id: 'Apa artinya Wudhu-friendly?', en: 'What does Wudhu-friendly mean?' },
+  'faq.a5': { id: 'Manset lengan kami dirancang dengan mekanisme mudah digulung yang tetap di tempat saat digulung untuk wudhu. Nggak ada lagi lengan basah atau karet yang kendor.', en: 'Our sleeve cuffs are designed with an easy-roll mechanism that stays in place when rolled up for wudhu. No more wet sleeves or elastic that loses its grip over time.' },
+  'faq.q6': { id: 'Apakah bisa kirim ke luar negeri?', en: 'Do you ship internationally?' },
+  'faq.a6': { id: 'Ya! Kami kirim ke seluruh Indonesia dan luar negeri. Ongkir dan waktu pengiriman bervariasi tergantung lokasi. Hubungi kami via WhatsApp untuk penawaran.', en: 'Yes! We ship nationwide across Indonesia and to international destinations. Shipping fees and delivery times vary by location. Contact us via WhatsApp for a quote.' },
+  'faq.q7': { id: 'Bagaimana kebijakan retur/tukar?', en: 'What is your return/exchange policy?' },
+  'faq.a7': { id: 'Kami menawarkan jaminan tukar 7 hari dari tanggal pengiriman. Kalau ukurannya nggak pas atau kamu nggak puas, bisa tukar dengan ukuran atau model lain. Barang harus belum dipakai dan dalam kondisi asli.', en: "We offer a 7-day exchange guarantee from the date of delivery. If the size doesn't fit or you're not satisfied with the product, you can exchange it for a different size or style. The item must be unused and in original condition." },
+  'faq.q8': { id: 'Apakah COD (Bayar di Tempat) tersedia?', en: 'Is COD (Cash on Delivery) available?' },
+  'faq.a8': { id: 'Ya, COD tersedia untuk sebagian besar wilayah Indonesia. Kamu bisa bayar saat paket sampai. Untuk pesanan luar negeri, kami menerima transfer bank dan e-wallet.', en: 'Yes, COD is available for most areas in Indonesia. You can pay when your package arrives at your doorstep. For international orders, we accept bank transfer and e-wallet payments.' },
+
+  // ─── Footer ───
+  'footer.ctaTitle':    { id: 'Siap Tampil Jenjang & Elegan?', en: 'Ready to Look Elongated & Elegant?' },
+  'footer.ctaSub':      { id: 'Dapatkan saran ukuran personal dan update koleksi eksklusif langsung dari tim kami.', en: 'Get personalized sizing advice and exclusive collection updates directly from our team.' },
+  'footer.ctaBtn':      { id: 'Mulai Konsultasi WhatsApp',      en: 'Start WhatsApp Consultation' },
+  'footer.copyright':   { id: 'Hak cipta',                      en: 'All rights reserved' },
+}
+
+/** Lookup helper */
+export function t(key, lang) {
+  const entry = translations[key]
+  if (!entry) return key
+  return entry[lang] || entry.id
+}

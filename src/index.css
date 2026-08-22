@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling for anchor nav */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #FAF6F1;
+  color: #2C2C2C;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  /* Safe area padding for iPhone notch/dynamic island */
+  padding-top: env(safe-area-inset-top);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Utility class for display font */
+.font-display {
+  font-family: 'Playfair Display', serif;
+}
+
+/* WhatsApp pulse animation */
+@keyframes wa-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+  50%       { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+}
+.wa-pulse {
+  animation: wa-pulse 2s ease-in-out infinite;
+}
+
+/* ── Fade-in animation helper ── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up {
+  animation: fadeInUp 0.7s ease-out both;
+}
+
+/* ── Scroll-reveal (driven by useScrollReveal hook) ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* stagger children inside a revealed container */
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+.reveal-stagger.revealed > *:nth-child(1) { transition-delay: 0ms;   opacity:1; transform:translateY(0); }
+.reveal-stagger.revealed > *:nth-child(2) { transition-delay: 120ms;  opacity:1; transform:translateY(0); }
+.reveal-stagger.revealed > *:nth-child(3) { transition-delay: 240ms;  opacity:1; transform:translateY(0); }
+.reveal-stagger.revealed > *:nth-child(4) { transition-delay: 360ms;  opacity:1; transform:translateY(0); }
+.reveal-stagger.revealed > *:nth-child(5) { transition-delay: 480ms;  opacity:1; transform:translateY(0); }
+.reveal-stagger.revealed > *:nth-child(6) { transition-delay: 600ms;  opacity:1; transform:translateY(0); }
+
+/* ── Announcement bar marquee ── */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+/* ── Counter count-up helper ── */
+@keyframes countPulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.04); }
+}
+.animate-count-pulse {
+  animation: countPulse 0.6s ease-out;
+}
+
+/* ── iPhone & small-screen mobile fixes ── */
+@media (max-width: 639px) {
+  /* Tighter stats gap on mobile */
+  .stats-mobile { gap: 0.75rem; }
+  .stats-mobile .stat-divider { margin-left: 0.5rem; height: 1.75rem; }
+}
+
+/* ── Safe-area bottom padding for fixed elements ── */
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* ── FAQ stagger support (7+ items) ── */
+.reveal-stagger.revealed > *:nth-child(7) { transition-delay: 720ms;  opacity:1; transform:translateY(0); }
+.reveal-stagger.revealed > *:nth-child(8) { transition-delay: 840ms;  opacity:1; transform:translateY(0); }
